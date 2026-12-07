@@ -288,18 +288,18 @@
     "recordable": 0
   },
   {
-    "key": "吉吉资源",
-    "name": "吉吉资源",
-    "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/http://caiji.jjzyapi.com/api.php/provide/vod/",
-    "searchable": 1,
-    "recordable": 0
-  },
-  {
     "key": "厂长资源",
     "name": "厂长资源",
     "type": 1,
     "api": "https://cfkua.wokaotianshi.eu.org/https://api.changzhang.tv/api.php/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
+    "key": "吉吉资源",
+    "name": "吉吉资源",
+    "type": 1,
+    "api": "https://cfkua.wokaotianshi.eu.org/http://caiji.jjzyapi.com/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -368,22 +368,6 @@
     "recordable": 0
   },
   {
-    "key": "免费资源站",
-    "name": "免费资源站",
-    "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://yuanlib.com/api.php/provide/vod/",
-    "searchable": 1,
-    "recordable": 0
-  },
-  {
-    "key": "嘿嘿资源",
-    "name": "嘿嘿资源",
-    "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://api.heiapi.cc/api.php/provide/vod/",
-    "searchable": 1,
-    "recordable": 0
-  },
-  {
     "key": "金鹰资源",
     "name": "金鹰资源",
     "type": 1,
@@ -392,26 +376,18 @@
     "recordable": 0
   },
   {
-    "key": "火速资源",
-    "name": "火速资源",
+    "key": "免费资源站",
+    "name": "免费资源站",
     "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://api.huosuapi.cc/api.php/provide/vod/",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://yuanlib.com/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
   {
-    "key": "红楼资源",
-    "name": "红楼资源",
+    "key": "极品资源",
+    "name": "极品资源",
     "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://www.hlzyapi.vip/api.php/provide/vod/",
-    "searchable": 1,
-    "recordable": 0
-  },
-  {
-    "key": "黄色仓库",
-    "name": "黄色仓库",
-    "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://hsckzy888.com/api.php/provide/vod/",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://jipinvip1.com/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -424,10 +400,34 @@
     "recordable": 0
   },
   {
-    "key": "极品资源",
-    "name": "极品资源",
+    "key": "嘿嘿资源",
+    "name": "嘿嘿资源",
     "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://jipinvip1.com/api.php/provide/vod/",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://api.heiapi.cc/api.php/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
+    "key": "黄色仓库",
+    "name": "黄色仓库",
+    "type": 1,
+    "api": "https://cfkua.wokaotianshi.eu.org/https://hsckzy888.com/api.php/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
+    "key": "红楼资源",
+    "name": "红楼资源",
+    "type": 1,
+    "api": "https://cfkua.wokaotianshi.eu.org/https://www.hlzyapi.vip/api.php/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
+    "key": "火速资源",
+    "name": "火速资源",
+    "type": 1,
+    "api": "https://cfkua.wokaotianshi.eu.org/https://api.huosuapi.cc/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -448,10 +448,10 @@
     "recordable": 0
   },
   {
-    "key": "大奶子资源",
-    "name": "大奶子资源",
+    "key": "桃花资源",
+    "name": "桃花资源",
     "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://apidanaizi.com/api.php/provide/vod/",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://thzy1.me/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -464,10 +464,10 @@
     "recordable": 0
   },
   {
-    "key": "桃花资源",
-    "name": "桃花资源",
+    "key": "豆豆资源",
+    "name": "豆豆资源",
     "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://thzy1.me/api.php/provide/vod/",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://api.douapi.cc/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -476,6 +476,14 @@
     "name": "CK伦理资源",
     "type": 1,
     "api": "https://cfkua.wokaotianshi.eu.org/https://ckzy.me/api.php/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
+    "key": "大奶子资源",
+    "name": "大奶子资源",
+    "type": 1,
+    "api": "https://cfkua.wokaotianshi.eu.org/https://apidanaizi.com/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -504,10 +512,10 @@
     "recordable": 0
   },
   {
-    "key": "豆豆资源",
-    "name": "豆豆资源",
+    "key": "乐播资源",
+    "name": "乐播资源",
     "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://api.douapi.cc/api.php/provide/vod/",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://lbapi9.com/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
@@ -516,14 +524,6 @@
     "name": "番号资源",
     "type": 1,
     "api": "https://cfkua.wokaotianshi.eu.org/http://fhapi9.com/api.php/provide/vod/",
-    "searchable": 1,
-    "recordable": 0
-  },
-  {
-    "key": "乐播资源",
-    "name": "乐播资源",
-    "type": 1,
-    "api": "https://cfkua.wokaotianshi.eu.org/https://lbapi9.com/api.php/provide/vod/",
     "searchable": 1,
     "recordable": 0
   },
